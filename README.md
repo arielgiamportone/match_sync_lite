@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de match_sync_lite"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 # MatchSync Lite
 
 **MatchSync Lite** es una solución ligera para la conciliación de datos en la industria retail, diseñada para automatizar la comparación entre las ventas diarias registradas en el sistema de caja y los depósitos bancarios recibidos.  
@@ -57,8 +61,8 @@ my_matchsync_project/
 
 1. Clona el repositorio:
 
-   git clone https://github.com/tu_usuario/matchsync-lite.git
-   cd matchsync-lite
+   git clone https://github.com/arielgiamportone/match_sync_lite.git
+   cd match_sync_lite
 
 2. Crea y activa el entorno virtual (por ejemplo, con venv):
 
@@ -98,7 +102,6 @@ Este proyecto está licenciado bajo la MIT License.
 
 🧑‍💻 Autor
 Ingeniero Ariel Luján Giamportone
-📧 [giamportone1@gmail.com]
-🔗 (LinkedIn): [https://www.linkedin.com/in/agiamportone/] | (GitHub): [https://github.com/arielgiamportone]
+🔗 [LinkedIn](https://www.linkedin.com/in/agiamportone/) · [GitHub](https://github.com/arielgiamportone)
 
-Para cualquier consulta o sugerencia, puedes contactar a mi correo electrónico.
+Para cualquier consulta o sugerencia, abre un issue en este repositorio o escríbeme por LinkedIn.
